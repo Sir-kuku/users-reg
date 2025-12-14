@@ -1,0 +1,91 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background: lightcyan;
+}
+div {
+  background: rgb(196, 203, 210);
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+}
+.first {
+  text-transform: uppercase;
+  color: darkcyan;
+}
+.second {
+  font: italic 550 21px Arial, sans-serif;
+  text-transform: uppercase;
+  color: rgb(62, 105, 105);
+  transition: 0.2s;
+}
+.registeredUserDetails {
+  margin: 20px auto;
+  padding: 10px;
+  border: 1px dashed darkcyan;
+  width: 300px;
+  background: lightcyan;
+  color: rgb(6, 92, 92);
+  text-transform: capitalize;
+  text-align: left;
+}
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background: lightcyan;
+  color: #131212;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+button:hover {
+  background: darkcyan;
+}
+@media screen and (max-width: 480px) {
+  div {
+    padding: 1.5rem;
+  }
+
+  .first {
+    font-size: 1rem;
+  }
+
+  .second {
+    font-size: 1.1rem;
+  }
+
+  .registeredUserDetails {
+    max-width: 90%;
+    padding: 0.8rem;
+  }
+
+  button {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+  }
+}
+@media screen and (min-width: 481px) and (max-width: 768px) {
+  div {
+    padding: 2rem;
+  }
+
+  .first {
+    font-size: 1.1rem;
+  }
+
+  .second {
+    font-size: 1.2rem;
+  }
+
+  button {
+    padding: 0.6rem 1.2rem;
+    font-size: 1rem;
+  }
+}
